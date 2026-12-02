@@ -1,0 +1,19 @@
+{
+  "name": "เกมนักล่าตารางสูตรคูณ",
+  "short_name": "นักล่าสูตรคูณ",
+  "lang": "th",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4edff",
+  "theme_color": "#673ab7",
+  "icons": [
+    {
+      "src": "tiger.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
